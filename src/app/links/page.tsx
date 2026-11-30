@@ -3,6 +3,32 @@
 import Image from "next/image";
 import Link from "next/link";
 
+function HackenProofIcon() {
+  return (
+    <svg
+      role="img"
+      viewBox="0 0 24 24"
+      xmlns="http://www.w3.org/2000/svg"
+      width="1em"
+      height="1em"
+      fill="currentColor"
+    >
+      <path
+        fillRule="evenodd"
+        d="M1 1h11v9L6.5 18 1 10V1zm5.5 3a2.2 2.2 0 100 4.4 2.2 2.2 0 000-4.4zm0 1.2a1 1 0 110 2 1 1 0 010-2z"
+      />
+      <path
+        d="M12 5h11v9l-5.5 8L12 14V5z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+      />
+      <circle cx="17.5" cy="10.5" r="1.8" fill="none" stroke="currentColor" strokeWidth="1" />
+      <circle cx="17.5" cy="10.5" r=".7" />
+    </svg>
+  );
+}
+
 function TryHackMeIcon() {
   return (
     <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor">
@@ -136,6 +162,11 @@ export default function LinksPage() {
       href: "https://hackerone.com/bulletonrails",
       label: "HackerOne",
       icon: <SiHackerone />,
+    },
+    {
+      href: "https://hackenproof.com/hackers/bulletonrails",
+      label: "HackenProof",
+      icon: <HackenProofIcon />,
     },
   ];
 
