@@ -3,6 +3,14 @@
 import Image from "next/image";
 import Link from "next/link";
 
+function HBHIcon() {
+  return (
+    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor">
+      <path fillRule="evenodd" d="M12 1C8 6 5 10 5 14.5a7 7 0 0014 0C19 10 16 6 12 1zm0 6c-2 3-3.5 5-3.5 7.5a3.5 3.5 0 007 0c0-2.5-1.5-4.5-3.5-7.5z"/>
+    </svg>
+  );
+}
+
 function HackenProofIcon() {
   return (
     <svg
@@ -156,7 +164,7 @@ export default function LinksPage() {
     {
       href: "https://hbh.sh/user/MitnickBR",
       label: "HBH",
-      icon: <Image src="/hbh-logo.svg" alt="HBH" width={12} height={12} className="opacity-70 group-hover:opacity-100 transition-opacity" />,
+      icon: <HBHIcon />,
     },
     {
       href: "https://hackerone.com/bulletonrails",
