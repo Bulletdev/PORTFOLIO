@@ -72,7 +72,5 @@ export type Translations = {
     instagram: string;
     x: string;
     telegram: string;
-    resume: string;
-    email: string;
   };
 };

@@ -56,7 +56,6 @@ import {
 } from "react-icons/fa6";
 import { SiHackerrank, SiHackerone } from "react-icons/si";
 import { MdOutlineEmail } from "react-icons/md";
-import { IoCloudDownloadOutline, IoLocationOutline } from "react-icons/io5";
 import { HiArrowUpRight } from "react-icons/hi2";
 import { PiTranslateBold } from "react-icons/pi";
 import { useLanguage } from "../contexts/languageContext";
@@ -143,16 +142,6 @@ export default function LinksPage() {
       label: t.links.telegram,
       icon: <FaTelegram />,
     },
-    {
-      href: t.cvUrl,
-      label: t.links.resume,
-      icon: <IoCloudDownloadOutline />,
-    },
-    {
-      href: "mailto:michael@effront.gg",
-      label: t.links.email,
-      icon: <MdOutlineEmail />,
-    },
   ];
 
   const secItems = [
@@ -211,8 +200,8 @@ export default function LinksPage() {
               {t.links.tagline}
             </p>
             <p className="flex items-center justify-center gap-1 text-spotify-light-gray text-xs mt-1.5">
-              <IoLocationOutline className="text-spotify-green" />
-              Feira de Santana, BA
+              <MdOutlineEmail className="text-spotify-green" />
+              michael@effront.gg
             </p>
           </div>
         </div>

@@ -286,7 +286,7 @@ export const pt: Translations = {
   },
   cvUrl: "https://drive.google.com/file/d/1WZX2Oo753y_65rwlVq2lc9tv_t6MhIiX/view",
   links: {
-    tagline: "Engenheiro de Software • Elixir • Ruby • Go",
+    tagline: "Software Architect • AppSec • DevSecOps",
     portfolio: "Portfólio",
     blog: "Blog",
     linkedin: "LinkedIn",
@@ -294,7 +294,5 @@ export const pt: Translations = {
     instagram: "Instagram",
     x: "X (Twitter)",
     telegram: "Telegram",
-    resume: "Currículo",
-    email: "E-mail",
   },
 };
