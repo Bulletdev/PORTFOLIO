@@ -199,10 +199,10 @@ export default function LinksPage() {
             <p className="text-spotify-green text-sm font-medium mt-0.5">
               {t.links.tagline}
             </p>
-            <p className="flex items-center justify-center gap-1 text-spotify-light-gray text-xs mt-1.5">
+            <a href="mailto:michael@effront.gg" className="flex items-center justify-center gap-1 text-spotify-light-gray hover:text-white text-xs mt-1.5 transition-colors">
               <MdOutlineEmail className="text-spotify-green" />
               michael@effront.gg
-            </p>
+            </a>
           </div>
         </div>
 
