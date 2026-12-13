@@ -72,5 +72,6 @@ export type Translations = {
     instagram: string;
     x: string;
     telegram: string;
+    youtube: string;
   };
 };

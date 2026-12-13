@@ -51,6 +51,7 @@ import {
   FaLinkedin,
   FaTelegram,
   FaXTwitter,
+  FaYoutube,
   FaCode,
   FaRss,
 } from "react-icons/fa6";
@@ -141,6 +142,11 @@ export default function LinksPage() {
       href: "https://t.me/PwnedByBullet",
       label: t.links.telegram,
       icon: <FaTelegram />,
+    },
+    {
+      href: "https://www.youtube.com/@bulletonrails",
+      label: t.links.youtube,
+      icon: <FaYoutube />,
     },
   ];
 
