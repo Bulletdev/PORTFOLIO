@@ -294,5 +294,6 @@ export const pt: Translations = {
     instagram: "Instagram",
     x: "X (Twitter)",
     telegram: "Telegram",
+    youtube: "YouTube",
   },
 };
