@@ -36,12 +36,12 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│  [■] Bilingual              — EN/PT with context-based language switching    │
-│  [■] Spotify dark UI        — #1db954 green palette, monospace aesthetic     │
+│  [■] Bilingual              — EN/PT with context-based language switching   │
+│  [■] Spotify dark UI        — #1db954 green palette, monospace aesthetic    │
 │  [■] Animated sections      — Framer Motion scroll reveals                  │
-│  [■] /whoami                — terminal-style biography with typewriter anim  │
-│  [■] /ctf                   — interactive browser-based CTF (4 stages)       │
-│  [■] ConsoleEgg             — devtools easter egg with window.whoami getter  │
+│  [■] /whoami                — terminal-style biography with typewriter anim │
+│  [■] /ctf                   — interactive browser-based CTF (4 stages)      │
+│  [■] ConsoleEgg             — devtools easter egg with window.whoami getter │
 │  [■] RightClickGuard        — Clippy on main pages, Windows error on /ctf   │
 │  [■] robots.txt hint        — classic recon path to /ctf                    │
 └─────────────────────────────────────────────────────────────────────────────┘
