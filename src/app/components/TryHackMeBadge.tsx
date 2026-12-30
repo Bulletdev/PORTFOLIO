@@ -5,7 +5,7 @@ import Link from "next/link";
 export function TryHackMeBadge() {
   return (
     <Link
-      href="https://tryhackme.com/p/BulletOnRails"
+      href="https://tryhackme.com/p/CraqueBullet"
       target="_blank"
       rel="noopener noreferrer"
       style={{ display: "block", width: "100%", maxWidth: 450 }}
