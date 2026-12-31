@@ -111,11 +111,6 @@ export default function LinksPage() {
     <main className="links-page">
       <div className="links-bg" aria-hidden="true" />
 
-      <Link href="/" className="links-wordmark" aria-label={t.backAria}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/bullet-wordmark.png" alt="Michael Bullet" />
-      </Link>
-
       <div className="links-col">
         {/* Avatar + identidade */}
         <Reveal>

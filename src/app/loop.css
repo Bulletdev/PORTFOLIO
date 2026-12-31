@@ -2081,7 +2081,7 @@ html.lenis body {
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: clamp(64px, 11vh, 120px) 20px clamp(44px, 8vh, 80px);
+  padding: clamp(24px, 4vh, 48px) 20px clamp(40px, 7vh, 72px);
   overflow: hidden;
 }
 /* backdrop hacker sutil: glow signal no topo + grade fina (eco do hero) */
@@ -2111,27 +2111,6 @@ html.lenis body {
 }
 
 /* wordmark discreto no canto superior esquerdo, volta pro portfolio */
-.links-wordmark {
-  position: absolute;
-  top: clamp(16px, 3vh, 26px);
-  left: clamp(16px, 4vw, 34px);
-  z-index: 3;
-  display: inline-flex;
-  opacity: 0.5;
-  transition:
-    opacity 0.2s var(--l-ease),
-    transform 0.2s var(--l-ease);
-}
-.links-wordmark img {
-  height: 22px;
-  width: auto;
-  display: block;
-}
-.links-wordmark:hover {
-  opacity: 1;
-  transform: translateY(-1px);
-}
-
 /* coluna central (linktree) */
 .links-col {
   position: relative;
@@ -2440,13 +2419,11 @@ html.lenis body {
 
 @media (prefers-reduced-motion: reduce) {
   .links-row,
-  .links-chip,
-  .links-wordmark {
+  .links-chip {
     transition: none;
   }
   .links-row:hover,
-  .links-chip:hover,
-  .links-wordmark:hover {
+  .links-chip:hover {
     transform: none;
   }
 }
