@@ -14,6 +14,8 @@
     "@tabler/icons-react": "^3.11.0",
     "clsx": "^2.1.1",
     "framer-motion": "^11.3.8",
+    "geist": "^1.10.0",
+    "lenis": "^1.3.32",
     "mini-svg-data-uri": "^1.4.4",
     "next": "^15.5.13",
     "react": "^18",

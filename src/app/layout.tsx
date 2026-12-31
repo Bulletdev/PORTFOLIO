@@ -1,36 +1,36 @@
 // layout.tsx
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { fraunces, geistSans, geistMono } from "./fonts";
 import "./globals.css";
+import "./loop.css";
 import { GeneralProvider } from "./contexts/generalContext";
 import { LanguageProvider } from "./contexts/languageContext";
 
-const inter = Inter({ subsets: ["latin"] });
+const SITE_URL = "https://www.michaelbullet.com";
+const DESC =
+  "Michael Bullet - Security Engineer. Arquiteto sistemas financeiros seguros (Elixir/OTP, Ruby, Go), AppSec/DevSecOps e seguranca ofensiva. Fundador da Effront.";
 
 export const metadata: Metadata = {
-  title: "Michael Bullet",
-  description: "Michael Bullet Portfolio",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Michael Bullet - Security Engineer",
+    template: "%s - Michael Bullet",
+  },
+  description: DESC,
   icons: { icon: "/bulletlogo.png" },
   openGraph: {
-    title: "Michael Bullet",
-    description: "FullStack Developer • Java • Ruby on Rails • Vue.js",
-    url: "https://michaelbullet.dev",
-    siteName: "Michael Bullet Portfolio",
-    images: [
-      {
-        url: "https://michaelbullet.dev/preview.png",
-        width: 1340,
-        height: 860,
-        alt: "Michael Bullet Portfolio",
-      },
-    ],
+    title: "Michael Bullet - Security Engineer",
+    description: DESC,
+    url: SITE_URL,
+    siteName: "Michael Bullet",
+    images: [{ url: "/preview.png", width: 1340, height: 860, alt: "Michael Bullet" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Michael Bullet",
-    description: "FullStack Developer • Java • Ruby on Rails • Vue.js",
-    images: ["https://michaelbullet.dev/preview.png"],
+    title: "Michael Bullet - Security Engineer",
+    description: DESC,
+    images: ["/preview.png"],
   },
 };
 
@@ -40,12 +40,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={inter.className}>
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${fraunces.variable}`}>
+      <body className="loop">
         <LanguageProvider>
-          <GeneralProvider>
-            {children}
-          </GeneralProvider>
+          <GeneralProvider>{children}</GeneralProvider>
         </LanguageProvider>
       </body>
     </html>
