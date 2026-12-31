@@ -166,38 +166,16 @@ export default function LinksPage() {
           </Link>
         </Reveal>
 
-        {/* Card do Academy */}
+        {/* Card do Academy (banner) */}
         <Reveal delay="d1">
           <Link href="/academy" className="links-academy">
-            <div className="links-academy-media">
-              <Image
-                src="/academy/lab-desktop.webp"
-                alt=""
-                aria-hidden="true"
-                fill
-                sizes="480px"
-                style={{ objectFit: "cover", objectPosition: "center" }}
-              />
-              <span className="links-academy-badge">{t.academy.badge}</span>
-            </div>
-            <div className="links-academy-body">
-              <div className="links-academy-head">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/icons/graduation-cap-white.svg"
-                  alt=""
-                  aria-hidden="true"
-                  width={22}
-                  height={22}
-                />
-                <span className="links-academy-title">{t.academy.title}</span>
-              </div>
-              <p className="links-academy-desc">{t.academy.desc}</p>
-              <span className="links-academy-cta">
-                {t.academy.cta}
-                <HiArrowUpRight aria-hidden="true" />
-              </span>
-            </div>
+            <Image
+              src="/academy/academy-banner.webp"
+              alt={`${t.academy.title} - ${t.academy.desc}`}
+              width={1100}
+              height={575}
+              className="links-academy-img"
+            />
           </Link>
         </Reveal>
 
