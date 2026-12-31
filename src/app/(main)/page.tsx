@@ -1,48 +1,34 @@
-"use client";
+import {
+  Hero,
+  Intro,
+  Manifesto,
+  Expertise,
+  Cases,
+  Proof,
+  Method,
+  About,
+  Cta,
+} from "../components/loop/Sections";
 
-import { useState } from "react";
-import ProfileCard from "../components/sections/ProfileCard";
-import Footer from "../components/Footer";
-import Skills from "../components/sections/Skills";
-import Projects from "../components/sections/Projects";
-import ProgrammingLanguages from "../components/sections/ProgrammingLanguages";
-import ExperienceItem from "../components/sections/ExperienceItems";
-import OpenedExperienceItem from "../components/sections/OpenedExperienceItem";
-import InteractiveTutorial from "../components/InteractiveTutorial";
-
+// Mantido para os componentes da home antiga (orfaos nesta branch) compilarem.
 export interface ProjectsProps {
   onSetExperienceSection?: () => void;
 }
 
 export default function Home() {
-  const [experienceSection, setExperienceSection] = useState<boolean>(false);
-
-  function handleSetExperienceSection() {
-    setExperienceSection((prev) => !prev);
-  }
-
   return (
     <>
-      <InteractiveTutorial />
-      <main className="w-screen max-w-[1800px] mx-auto pt-2 px-16 grid grid-cols-6 grid-rows-8 max-md:gap-2 gap-2 max-lg:flex max-lg:flex-col max-md:px-6 mb-4">
-        <ProfileCard />
-        {experienceSection ? (
-          <OpenedExperienceItem
-            onSetExperienceSection={handleSetExperienceSection}
-            className="max-md:hidden"
-          />
-        ) : (
-          <>
-            <ExperienceItem />
-            <Projects onSetExperienceSection={handleSetExperienceSection} />
-            <ProgrammingLanguages />
-          </>
-        )}
-        <OpenedExperienceItem className="block md:hidden" />
-
-        <Skills />
-        <Footer />
-      </main>
+      <Hero />
+      <div className="lpanel">
+        <Intro />
+        <Manifesto />
+        <Expertise />
+        <Cases />
+        <Proof />
+        <Method />
+        <About />
+        <Cta />
+      </div>
     </>
   );
 }
