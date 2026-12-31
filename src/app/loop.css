@@ -2111,27 +2111,6 @@ html.lenis body {
 }
 
 /* wordmark discreto no canto superior esquerdo, volta pro portfolio */
-.links-wordmark {
-  position: absolute;
-  top: clamp(16px, 3vh, 26px);
-  left: clamp(16px, 4vw, 34px);
-  z-index: 3;
-  display: inline-flex;
-  opacity: 0.5;
-  transition:
-    opacity 0.2s var(--l-ease),
-    transform 0.2s var(--l-ease);
-}
-.links-wordmark img {
-  height: 22px;
-  width: auto;
-  display: block;
-}
-.links-wordmark:hover {
-  opacity: 1;
-  transform: translateY(-1px);
-}
-
 /* coluna central (linktree) */
 .links-col {
   position: relative;
@@ -2440,13 +2419,11 @@ html.lenis body {
 
 @media (prefers-reduced-motion: reduce) {
   .links-row,
-  .links-chip,
-  .links-wordmark {
+  .links-chip {
     transition: none;
   }
   .links-row:hover,
-  .links-chip:hover,
-  .links-wordmark:hover {
+  .links-chip:hover {
     transform: none;
   }
 }
