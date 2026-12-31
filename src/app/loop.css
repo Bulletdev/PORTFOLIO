@@ -2305,13 +2305,13 @@ html.lenis body {
 }
 
 /* ---- chips plataformas de seguranca ---- */
-/* card do academy (destaque visual) */
+/* card do academy (banner clicavel) */
 .links-academy {
   display: block;
   overflow: hidden;
   border-radius: 16px;
   border: 1px solid var(--l-border-strong);
-  background: var(--l-card);
+  background: #0b0b0b;
   transition:
     border-color 0.25s var(--l-ease),
     transform 0.25s var(--l-ease),
@@ -2322,78 +2322,10 @@ html.lenis body {
   transform: translateY(-2px);
   box-shadow: var(--l-glow-sm);
 }
-.links-academy-media {
-  position: relative;
-  height: 148px;
-  background: #0b0b0b;
-}
-.links-academy-media::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(6, 6, 6, 0) 38%,
-    rgba(16, 16, 16, 0.9) 100%
-  );
-}
-.links-academy-badge {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  z-index: 2;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: var(--l-signal);
-  color: #fff;
-  font-family: var(--l-mono);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.links-academy-body {
-  padding: 15px 18px 18px;
-}
-.links-academy-head {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-}
-.links-academy-head img {
-  opacity: 0.9;
-}
-.links-academy-title {
-  font-family: var(--l-display);
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  color: var(--l-fg);
-}
-.links-academy-desc {
-  margin: 7px 0 0;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--l-ink-2);
-}
-.links-academy-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 14px;
-  padding: 9px 16px;
-  border-radius: 999px;
-  background: var(--l-signal);
-  color: #fff;
-  font-size: 12.5px;
-  font-weight: 600;
-  transition:
-    gap 0.2s var(--l-ease),
-    background 0.2s var(--l-ease);
-}
-.links-academy:hover .links-academy-cta {
-  gap: 10px;
-  background: var(--l-signal-dim);
+.links-academy-img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 /* fileira de icones das redes */
 .links-socials {
