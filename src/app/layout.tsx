@@ -6,7 +6,7 @@ import "./loop.css";
 import { GeneralProvider } from "./contexts/generalContext";
 import { LanguageProvider } from "./contexts/languageContext";
 
-const SITE_URL = "https://www.michaelbullet.com";
+const SITE_URL = "https://www.michaelbullet.dev";
 const DESC =
   "Michael Bullet - Security Engineer. Arquiteto sistemas financeiros seguros (Elixir/OTP, Ruby, Go), AppSec/DevSecOps e seguranca ofensiva. Fundador da Effront.";
 
@@ -23,14 +23,14 @@ export const metadata: Metadata = {
     description: DESC,
     url: SITE_URL,
     siteName: "Michael Bullet",
-    images: [{ url: "/preview.png", width: 1340, height: 860, alt: "Michael Bullet" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Michael Bullet - Software Architect, Application Security" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Michael Bullet - Security Engineer",
     description: DESC,
-    images: ["/preview.png"],
+    images: ["/og.png"],
   },
 };
 
